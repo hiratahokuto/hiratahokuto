@@ -1,4 +1,4 @@
-## Hi, I'm Hokuto Hirata 👋
+## Hi, I'm Hokuto Hirata
 
 M2 student at **The University of Electro-Communications** (Shimizu Lab), Tokyo.
 I work on **quantum optics**: measuring entangled photon pairs with femtosecond time resolution.
@@ -8,7 +8,7 @@ I work on **quantum optics**: measuring entangled photon pairs with femtosecond 
 
 ---
 
-### 📍 QUANTUM INNOVATION 2026 · Poster SE38
+### QUANTUM INNOVATION 2026 · Poster SE38
 
 **High-Time-Resolution Two-Photon Detection Using Dispersion-Compensated Sum-Frequency Generation**
 分散補償した和周波発生（SFG）による、高時間分解能の 2 光子検出
@@ -28,8 +28,4 @@ Result ／ 結果: 152 fs time bins resolved with a single-photon IRF ≤ 100 ±
 
 <a href="https://hiratahokuto.github.io/qi2026/#movie-3"><img src="https://hiratahokuto.github.io/qi2026/assets/play_single_photon_wavepacket_sfg_gate.jpg" alt="Movie 3: SFG gate" width="100%"></a>
 
-📂 3D setup & code ／ 実験系の 3D 図とコード: [github.com/hiratahokuto/qi2026](https://github.com/hiratahokuto/qi2026)
-
----
-
-🔭 Interests ／ 興味: SPDC · ultrafast optics（超高速光学）· SFG gating · JTI / JSI · Blender for physics explainers（物理の説明動画）
+3D setup & code ／ 実験系の 3D 図とコード: [github.com/hiratahokuto/qi2026](https://github.com/hiratahokuto/qi2026)
