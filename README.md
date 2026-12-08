@@ -13,13 +13,18 @@ I work on **quantum optics**: measuring entangled photon pairs with femtosecond 
 **High-Time-Resolution Two-Photon Detection Using Dispersion-Compensated Sum-Frequency Generation**
 分散補償した和周波発生（SFG）による、高時間分解能の 2 光子検出
 
-<a href="https://hiratahokuto.github.io/qi2026/"><img src="https://hiratahokuto.github.io/qi2026/site/source_system_overview.jpg" alt="QI2026 poster: 3D view of the photon-pair source" width="100%"></a>
+#### ▶ [Watch the 3 movies ／ 動画 3 本を見る](https://hiratahokuto.github.io/qi2026/#movies)
 
-▶ **[Watch the movies & see the setup ／ 動画と実験系を見る](https://hiratahokuto.github.io/qi2026/)**
+<a href="https://hiratahokuto.github.io/qi2026/#movies"><img src="https://hiratahokuto.github.io/qi2026/assets/movies_banner.jpg" alt="Three explainer movies: 1 photon-pair source, 2 dispersion compensation, 3 SFG gate" width="100%"></a>
 
-- 152 fs time bins resolved ／ 152 fs の時間ビンを分解
-- Single-photon IRF ≤ 100 ± 9 fs ／ 1 光子の時間分解能 ≤ 100 ± 9 fs
-- Code ／ コード: [github.com/hiratahokuto/qi2026](https://github.com/hiratahokuto/qi2026)
+1. [**Photon-pair source** ／ 光源（時間ビンをもつ光子対）](https://hiratahokuto.github.io/qi2026/#movie-1)
+2. [**Dispersion compensation** ／ 分散補償](https://hiratahokuto.github.io/qi2026/#movie-2)
+3. [**SFG gate** ／ SFG ゲートで単一光子波束を測る](https://hiratahokuto.github.io/qi2026/#movie-3)
+
+Result ／ 結果: 152 fs time bins resolved with a single-photon IRF ≤ 100 ± 9 fs
+（152 fs の時間ビンを、1 光子の時間分解能 ≤ 100 ± 9 fs で分解）
+
+📂 3D setup & code ／ 実験系の 3D 図とコード: [github.com/hiratahokuto/qi2026](https://github.com/hiratahokuto/qi2026)
 
 ---
 
