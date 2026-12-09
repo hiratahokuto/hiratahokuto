@@ -13,8 +13,8 @@ I work on **quantum optics**: measuring entangled photon pairs with femtosecond 
 **High-Time-Resolution Two-Photon Detection Using Dispersion-Compensated Sum-Frequency Generation**
 分散補償した和周波発生（SFG）による、高時間分解能の 2 光子検出
 
-Result ／ 結果: 152 fs time bins resolved with a single-photon IRF ≤ 100 ± 9 fs
-（152 fs の時間ビンを、1 光子の時間分解能 ≤ 100 ± 9 fs で分解）
+Result ／ 結果: 152 fs time bins resolved; single-photon IRF ≤ 115 fs (95 % upper limit), consistent with the calculated 116 fs
+（152 fs の時間ビンを分解。1 光子の時間分解能は ≤ 115 fs〔95 % 信頼上限〕で、計算の 116 fs と矛盾しない）
 
 #### ▶ 1. Photon-pair source ／ 光源（時間ビンをもつ光子対）
 
