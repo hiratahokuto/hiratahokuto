@@ -28,4 +28,8 @@ Result ／ 結果: 152 fs time bins resolved with a single-photon IRF ≤ 100 ±
 
 <a href="https://hiratahokuto.github.io/qi2026/#movie-3"><img src="https://hiratahokuto.github.io/qi2026/assets/play_single_photon_wavepacket_sfg_gate.jpg" alt="Movie 3: SFG gate" width="100%"></a>
 
+#### ▶ 4. Time resolution from the fringe ／ 縞の深さから時間分解能を読む
+
+<a href="https://hiratahokuto.github.io/qi2026/#movie-4"><img src="https://hiratahokuto.github.io/qi2026/assets/play_fringe_time_resolution.jpg" alt="Movie 4: time resolution from the fringe" width="100%"></a>
+
 3D setup & code ／ 実験系の 3D 図とコード: [github.com/hiratahokuto/qi2026](https://github.com/hiratahokuto/qi2026)
